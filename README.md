@@ -43,6 +43,8 @@ npm install
 
 The project's `.env` takes precedence over `ATAI_*` variables exported in your shell (see `vite.config.js`), so a shell profile pointing at another deployment can't redirect the app.
 
+**Free trial:** Newton Omega 1.5 (`omega-embedding`), which drives the anomaly detection and the embedding panel, is also served on the free trial. Use a free-trial key with `ATAI_API_ENDPOINT=https://try.archetypeai.app/api`. Operator suggestions call Newton C 2.6, which needs a production account. The free trial is performance-limited, so expect slower responses than the production timings in this README.
+
 ### Data
 
 The SWaT dataset isn't included: it's distributed by iTrust, and this repo doesn't redistribute it. See [Data](#data) for where to get it. Put the two raw CSVs in `data/`, then:
