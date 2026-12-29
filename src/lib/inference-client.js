@@ -42,7 +42,11 @@ async function post(base, apiKey, path, body, timeoutMs) {
 	try {
 		const res = await fetch(`${base}${path}`, {
 			method: 'POST',
-			headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+			headers: {
+				Authorization: `Bearer ${apiKey}`,
+				'X-Atai-Client': 'agent_skills',
+				'Content-Type': 'application/json'
+			},
 			body: body === undefined ? undefined : JSON.stringify(body),
 			signal: controller.signal
 		});
